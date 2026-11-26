@@ -2,7 +2,7 @@
 #SingleInstance Force
 SendMode Input
 SetBatchLines, -1
-CoordMode, Pixel, Windows
+CoordMode, Pixel, Client
 
 global Fishing := false
 global CastTime := 1000
@@ -15,7 +15,7 @@ IniRead, CastTime, Settings.ini, Fishing, CastTime, 1000
 ; ==========================
 F8::
 ToolTip, Hold LEFT MOUSE for your desired cast power...
-Sleep 500
+Sleep 1000
 
 KeyWait, LButton, D
 StartTime := A_TickCount
@@ -39,7 +39,7 @@ Fishing := !Fishing
 if (Fishing) {
 ToolTip, Fishing Started
 SetTimer, RemoveToolTip, -1000
-SetTimer, FishingLoop, 100 ; Run loop
+SetTimer, FishingLoop, On, 100 ; Run loop
 } else {
 ToolTip, Fishing Stopped
 SetTimer, RemoveToolTip, -1000
@@ -64,19 +64,6 @@ return
 ; ==========================
 ; Fishing Loop
 ; ==========================
-; Find Roblox window by executable and class
-    if (!WinExist("ahk_exe RobloxPlayerBeta.exe")) {
-        ToolTip, Error: Roblox is not running., 5, 5
-        Sleep, 2000
-        ToolTip
-        return
-    }
-    
-    WinGet, previousWindow, ID, A
-    
-    WinActivate, ahk_exe RobloxPlayerBeta.exe
-    Sleep, 100  
-
 FishingLoop:
 if (!Fishing)
 return
