@@ -2,17 +2,18 @@
 
 Auto-fishing macro for Roblox (AutoHotkey v1.1).
 
-Snap your Roblox window to the top right-hand corner and make it as small as possible.
-If your screen is a different size, calibrate the fish bar once (below) and it will work.
+*Snap your Roblox window to the top right-hand corner and make it as small as possible.*
+*If your screen is a different size, calibrate the fish bar once (below) and it will work.*
 
-V1 and v2 run off predefined pixels and locations, just load up have your mouse where you want the rod to cast and press f10
+# V1 and v2 run off predefined pixels and locations, just load up have your mouse where you want the rod to cast and press f10
+# v3 lets you press f7 to set the fishing bar detection / location yourself to save YOUR coords and pixels for a no fail run
+# it also uses the png to detect when to click to cast again,
 
-v3 lets you press f7 to set the fishing bar detection / location yourself to save YOUR coords and pixels for a no fail run
-it also uses the png to detect when to click to cast again,
+> any other versions are just extras the only thing you need to do for all is run as admin, the hit f10
 
-any other versions are just extras the only thing you need to do for all is run as admin,
 theres no gui, hit f10 and let it run, if v1 and v2 dont start the clicking to pull the fish in run v3,
 this should run fine, if it doesnt, hit f7 (or f6 is im stupid and its f6) to set the locations then hit f10 again.
+
 if you need to set the location with 2 points after the pixels select a top bit of the purple fishing bar and then a bottom bit.
 so just inside the purple fishing bar at the bottom, if it fails set it to the top left of the bar and bottom right so it selects the entire bar,
 this shouldnt be necessary but youre picking pixels inside that bar to search for so any region you set after the pixels if the script asks should only 
