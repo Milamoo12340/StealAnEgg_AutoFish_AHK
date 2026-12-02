@@ -5,7 +5,7 @@ Auto-fishing macro for Roblox (AutoHotkey v1.1).
 *Snap your Roblox window to the top right-hand corner and make it as small as possible.*
 *If your screen is a different size, calibrate the fish bar once (below) and it will work.*
 
-# V1 and v2 run off predefined pixels and locations, just load up have your mouse where you want the rod to cast and press f10
+# V1 and v2 run off predefined pixels and locations, just load as admin, have your mouse where you want the rod to cast and press f10
 # v3 lets you press f7 to set the fishing bar detection / location yourself to save YOUR coords and pixels for a no fail run
 # it also uses the png to detect when to click to cast again,
 
