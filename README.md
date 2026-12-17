@@ -27,7 +27,6 @@ be inside the bar, i forget if i added this function or not and hopefully you wo
 | **F7** | Calibrate the bottom click fish bar (for a different screen or window size) | this has already been set so run the macro with f10 first then see if you need to edit these if the fish clicking fails.
  
 
-
 ## Calibrating the fish bar (F7)
 
 Do this with the game window active, with a fish bar showing if you can.
